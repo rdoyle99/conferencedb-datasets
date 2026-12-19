@@ -1,0 +1,10 @@
+{
+  "name": "conferencedb-datasets",
+  "title": "ConferenceDB: Top 100 B2B Trade Shows & Conferences (2027 Exhibitor Index)",
+  "homepage": "https://conferencedatabase.com/top-100",
+  "licenses": [{ "name": "CC-BY-4.0", "title": "Creative Commons Attribution 4.0" }],
+  "resources": [
+    { "name": "lists", "path": "lists.csv", "format": "csv" },
+    { "name": "top-100-b2b-trade-shows-2027", "path": "data/top-100-b2b-trade-shows-2027.csv", "format": "csv" }
+  ]
+}

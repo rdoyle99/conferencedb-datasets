@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "ConferenceDB: Top 100 B2B Trade Shows, Exhibitor Retention & Sponsorship Pricing Dataset (2027)"
+message: "If you use these open tables in research, journalism, or software, please cite this repository and link the canonical URL."
+type: dataset
+authors:
+  - given-names: Ryan
+    family-names: Doyle
+    affiliation: ConferenceDB
+date-released: "2026-12-18"
+url: "https://conferencedatabase.com/top-100"
+repository-code: "https://github.com/rdoyle99/conferencedb-datasets"
+license: CC-BY-4.0
+keywords:
+  - b2b trade shows
+  - conference exhibitors
+  - sponsorship pricing
+  - event marketing
